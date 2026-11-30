@@ -1,0 +1,4 @@
+# Désindexation de tout le site (pages, images, CV PDF)
+<IfModule mod_headers.c>
+    Header set X-Robots-Tag "noindex, nofollow, noarchive, nosnippet, noimageindex"
+</IfModule>
